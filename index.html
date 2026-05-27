@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+background:linear-gradient(135deg,#020617,#0f172a,#2563eb);
+padding:20px;
+position:relative;
+}
+
+header::before{
+content:'';
+position:absolute;
+width:300px;
+height:300px;
+background:#38bdf8;
+filter:blur(120px);
+opacity:0.3;
+top:10%;
+left:10%;
+}
+
+header img{
+width:190px;
+height:190px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid #38bdf8;
+box-shadow:0 0 35px #38bdf8;
+z-index:1;
+}
+
+header h1{
+margin-top:25px;
+font-size:55px;
+letter-spacing:2px;
+z-index:1;
+}
+
+header p{
+margin-top:12px;
+font-size:24px;
+color:#cbd5e1;
+z-index:1;
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#38bdf8;
+position:relative;
+}
+
+.title::after{
+content:'';
+width:100px;
+height:4px;
+background:#38bdf8;
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+bottom:-12px;
+border-radius:10px;
+}
+
+.about{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:40px;
+}
+
+.about-text{
+max-width:700px;
+font-size:20px;
+line-height:35px;
+text-align:center;
+color:#e2e8f0;
+background:#1e293b;
+padding:35px;
+border-radius:25px;
+box-shadow:0 0 25px rgba(56,189,248,0.2);
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+border-radius:25px;
+overflow:hidden;
+transition:0.4s;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+position:relative;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 0 25px #38bdf8;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:22px;
+text-align:center;
+}
+
+.card-content h3{
+font-size:25px;
+margin-bottom:12px;
+color:#38bdf8;
+}
+
+.card-content p{
+font-size:16px;
+color:#cbd5e1;
+line-height:26px;
+}
+
+.contact{
+background:#1e293b;
+padding:50px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 25px rgba(56,189,248,0.2);
+}
+
+.contact p{
+margin:18px;
+font-size:22px;
+color:#e2e8f0;
+}
+
+footer{
+background:#020617;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+font-size:18px;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:38px;
+}
+
+header p{
+font-size:18px;
+}
+
+.title{
+font-size:32px;
+}
+
+.about-text{
+font-size:17px;
+line-height:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="a.png" alt="Student Photo">
+
+<h1>MD UMAR ALI</h1>
+
+<p>Computer Science Student</p>
+
+</header>
+
+<section>
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<div class="about-text">
+
+<p>
+Hello! I am a passionate Computer Science student interested in web development,
+programming, and modern technologies. I love creating attractive websites,
+learning new skills, and building creative projects every day.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">School</h2>
+
+<div class="container">
+
+<div class="card">
+
+<img src="https://dapsnanded.com/wp-content/uploads/2025/07/1-5.jpg" alt="School">
+
+<div class="card-content">
+
+<h3>DAR-AL-ARQAM PUBLIC SCHOOL</h3>
+
+<p>Pursuing schooling with excellent academic performance and active participation.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Skills</h2>
+
+<div class="container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="HTML">
+
+<div class="card-content">
+
+<h3>HTML</h3>
+
+<p>Creating structured and modern responsive webpages.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="CSS">
+
+<div class="card-content">
+
+<h3>CSS</h3>
+
+<p>Designing beautiful and professional user interfaces.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935" alt="Python">
+
+<div class="card-content">
+
+<h3>PYTHON</h3>
+
+<p>Programming powerful applications using Python language.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Hobbies</h2>
+
+<div class="container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="Coding">
+
+<div class="card-content">
+
+<h3>Coding</h3>
+
+<p>Building creative and innovative software projects.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794" alt="Reading">
+
+<div class="card-content">
+
+<h3>Reading</h3>
+
+<p>Learning through books, articles, and technology blogs.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Travel">
+
+<div class="card-content">
+
+<h3>Traveling</h3>
+
+<p>Exploring new places, cultures, and experiences.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4" alt="Photography">
+
+<div class="card-content">
+
+<h3>Photography</h3>
+
+<p>Capturing beautiful memories and creative moments.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section>
+
+<h2 class="title">Achievements</h2>
+
+<div class="container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018" alt="Football">
+
+<div class="card-content">
+
+<h3>Football Player</h3>
+
+<p>District Level Football Competition Winner.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="contact">
+
+<h2 class="title">Contact</h2>
+
+<p>📧 mdumarali00800gmail.com</p>
+
+<p>📱 8856055058</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 MD UMAR ALI | Professional Portfolio</p>
+
+</footer>
+
+</body>
+</html>
